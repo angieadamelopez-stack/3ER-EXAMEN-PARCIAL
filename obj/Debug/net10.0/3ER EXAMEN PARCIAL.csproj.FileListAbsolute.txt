@@ -1,0 +1,14 @@
+C:\Users\KatyLove\OneDrive\Escritorio\3ER EXAMEN PARCIAL\bin\Debug\net10.0\3ER EXAMEN PARCIAL.exe
+C:\Users\KatyLove\OneDrive\Escritorio\3ER EXAMEN PARCIAL\bin\Debug\net10.0\3ER EXAMEN PARCIAL.deps.json
+C:\Users\KatyLove\OneDrive\Escritorio\3ER EXAMEN PARCIAL\bin\Debug\net10.0\3ER EXAMEN PARCIAL.runtimeconfig.json
+C:\Users\KatyLove\OneDrive\Escritorio\3ER EXAMEN PARCIAL\bin\Debug\net10.0\3ER EXAMEN PARCIAL.dll
+C:\Users\KatyLove\OneDrive\Escritorio\3ER EXAMEN PARCIAL\bin\Debug\net10.0\3ER EXAMEN PARCIAL.pdb
+C:\Users\KatyLove\OneDrive\Escritorio\3ER EXAMEN PARCIAL\obj\Debug\net10.0\3ER EXAMEN PARCIAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KatyLove\OneDrive\Escritorio\3ER EXAMEN PARCIAL\obj\Debug\net10.0\3ER EXAMEN PARCIAL.AssemblyInfoInputs.cache
+C:\Users\KatyLove\OneDrive\Escritorio\3ER EXAMEN PARCIAL\obj\Debug\net10.0\3ER EXAMEN PARCIAL.AssemblyInfo.cs
+C:\Users\KatyLove\OneDrive\Escritorio\3ER EXAMEN PARCIAL\obj\Debug\net10.0\3ER EXAMEN PARCIAL.csproj.CoreCompileInputs.cache
+C:\Users\KatyLove\OneDrive\Escritorio\3ER EXAMEN PARCIAL\obj\Debug\net10.0\3ER EXAMEN PARCIAL.dll
+C:\Users\KatyLove\OneDrive\Escritorio\3ER EXAMEN PARCIAL\obj\Debug\net10.0\refint\3ER EXAMEN PARCIAL.dll
+C:\Users\KatyLove\OneDrive\Escritorio\3ER EXAMEN PARCIAL\obj\Debug\net10.0\3ER EXAMEN PARCIAL.pdb
+C:\Users\KatyLove\OneDrive\Escritorio\3ER EXAMEN PARCIAL\obj\Debug\net10.0\3ER EXAMEN PARCIAL.genruntimeconfig.cache
+C:\Users\KatyLove\OneDrive\Escritorio\3ER EXAMEN PARCIAL\obj\Debug\net10.0\ref\3ER EXAMEN PARCIAL.dll
